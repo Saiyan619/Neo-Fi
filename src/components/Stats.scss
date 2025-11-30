@@ -1,0 +1,51 @@
+.stats-section {
+    padding: 6rem 0;
+    background: #0a0a0a;
+
+    .stats-container {
+        text-align: center;
+
+        .stats-subtitle {
+            color: #a3ff12;
+            font-size: 0.9rem;
+            font-weight: 600;
+            display: block;
+            margin-bottom: 1rem;
+        }
+
+        h2 {
+            font-size: 2.5rem;
+            font-weight: 700;
+            margin-bottom: 1rem;
+        }
+
+        p {
+            color: #a1a1a1;
+            max-width: 600px;
+            margin: 0 auto 4rem;
+        }
+    }
+
+    .stats-grid {
+        display: flex;
+        justify-content: center;
+        gap: 4rem;
+        flex-wrap: wrap;
+    }
+
+    .stat-item {
+        text-align: center;
+
+        .stat-value {
+            font-size: 3rem;
+            font-weight: 700;
+            color: #a3ff12;
+            margin-bottom: 0.5rem;
+        }
+
+        .stat-label {
+            color: #a1a1a1;
+            font-size: 1.1rem;
+        }
+    }
+}

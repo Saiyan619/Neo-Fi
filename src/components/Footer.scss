@@ -1,0 +1,229 @@
+.footer-main {
+  background: #000;
+  padding: 4rem 0 2rem;
+  border-top: 1px solid rgba(255, 255, 255, 0.05);
+
+  .footer-content {
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 3rem;
+    margin-bottom: 4rem;
+  }
+
+  // Brand Section
+  .footer-brand {
+    max-width: 300px;
+
+    .brand-logo {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      margin-bottom: 1.5rem;
+
+      .logo-circle {
+        width: 30px;
+        height: 30px;
+        background: #a3ff12;
+        border-radius: 50%;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        font-weight: bold;
+        color: #000;
+        flex-shrink: 0;
+      }
+
+      .logo-text {
+        font-size: 1.5rem;
+        font-weight: bold;
+        color: #fff;
+      }
+    }
+
+    .brand-description {
+      color: #a1a1a1;
+      font-size: 0.9rem;
+      margin-bottom: 2rem;
+      line-height: 1.6;
+    }
+  }
+
+  // Links Section
+  .footer-links {
+    display: flex;
+    gap: 4rem;
+    flex-wrap: wrap;
+
+    .footer-link-group {
+      h4 {
+        margin-bottom: 1.5rem;
+        font-size: 1.1rem;
+        color: #fff;
+      }
+
+      ul {
+        display: flex;
+        flex-direction: column;
+        gap: 0.8rem;
+        color: #a1a1a1;
+        list-style: none;
+        padding: 0;
+        margin: 0;
+
+        li {
+          a {
+            color: #a1a1a1;
+            text-decoration: none;
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+            transition: color 0.3s;
+
+            &:hover {
+              color: #a3ff12;
+            }
+          }
+        }
+      }
+    }
+  }
+
+  // Newsletter Section
+  .footer-newsletter {
+    h4 {
+      margin-bottom: 1.5rem;
+      font-size: 1.1rem;
+      color: #fff;
+    }
+
+    .newsletter-input-group {
+      display: flex;
+      gap: 0.5rem;
+
+      input {
+        background: transparent;
+        border: 1px solid #333;
+        padding: 0.8rem;
+        border-radius: 4px;
+        color: #fff;
+        outline: none;
+        flex: 1;
+        transition: border-color 0.3s;
+
+        &:focus {
+          border-color: #a3ff12;
+        }
+
+        &::placeholder {
+          color: #666;
+        }
+      }
+
+      button {
+        background: #a3ff12;
+        color: #000;
+        width: 40px;
+        height: 40px;
+        border-radius: 50%;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        border: none;
+        cursor: pointer;
+        flex-shrink: 0;
+        transition: background 0.3s;
+
+        &:hover {
+          background: #b8ff47;
+        }
+
+        svg {
+          transform: rotate(45deg);
+        }
+      }
+    }
+  }
+
+  // Footer Bottom
+  .footer-bottom {
+    border-top: 1px solid rgba(255, 255, 255, 0.05);
+    padding-top: 2rem;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    color: #555;
+    font-size: 0.8rem;
+    flex-wrap: wrap;
+    gap: 1rem;
+
+    p {
+      margin: 0;
+    }
+
+    .footer-bottom-links {
+      display: flex;
+      gap: 1rem;
+
+      a {
+        color: #555;
+        text-decoration: none;
+        transition: color 0.3s;
+
+        &:hover {
+          color: #a3ff12;
+        }
+      }
+    }
+  }
+}
+
+// Responsive Design
+@media (max-width: 1024px) {
+  .footer-main {
+    .footer-content {
+      gap: 2rem;
+    }
+
+    .footer-links {
+      gap: 2rem;
+    }
+  }
+}
+
+@media (max-width: 768px) {
+  .footer-main {
+    padding: 3rem 0 1.5rem;
+
+    .footer-content {
+      flex-direction: column;
+      gap: 2rem;
+      margin-bottom: 2rem;
+    }
+
+    .footer-links {
+      flex-direction: column;
+      gap: 1.5rem;
+    }
+
+    .footer-newsletter {
+      .newsletter-input-group {
+        flex-direction: column;
+
+        input,
+        button {
+          width: 100%;
+        }
+      }
+    }
+
+    .footer-bottom {
+      flex-direction: column;
+      text-align: center;
+
+      .footer-bottom-links {
+        flex-direction: column;
+      }
+    }
+  }
+}

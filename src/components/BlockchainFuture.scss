@@ -1,0 +1,118 @@
+.blockchain-future-section {
+  padding: 6rem 0;
+  background: #050505;
+  overflow: hidden;
+
+  .blockchain-container {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 4rem;
+  }
+
+  // Image Section
+  .blockchain-image-wrapper {
+    flex: 1 1 400px;
+    display: flex;
+    justify-content: center;
+
+    img {
+      max-width: 100%;
+      height: auto;
+      filter: drop-shadow(0 0 30px rgba(163, 255, 18, 0.1));
+    }
+  }
+
+  // Content Section
+  .blockchain-content {
+    flex: 1 1 500px;
+
+    .blockchain-subtitle {
+      color: #a3ff12;
+      font-size: 0.9rem;
+      font-weight: 600;
+      display: block;
+      margin-bottom: 1rem;
+    }
+
+    h2 {
+      font-size: 2.5rem;
+      font-weight: 700;
+      margin-bottom: 3rem;
+    }
+
+    .features-list {
+      display: flex;
+      flex-direction: column;
+      gap: 2rem;
+
+      .feature-item {
+        background: #0f0f0f;
+        padding: 1.5rem;
+        border-radius: 12px;
+        border: 1px solid rgba(255, 255, 255, 0.05);
+        display: flex;
+        gap: 1rem;
+
+        .feature-icon {
+          min-width: 24px;
+          color: #a3ff12;
+          margin-top: 4px;
+        }
+
+        .feature-text {
+          h4 {
+            font-size: 1.1rem;
+            margin-bottom: 0.5rem;
+            color: #fff;
+          }
+
+          p {
+            color: #a1a1a1;
+            font-size: 0.9rem;
+            line-height: 1.5;
+          }
+        }
+      }
+    }
+  }
+}
+
+// Responsive Design
+@media (max-width: 1024px) {
+  .blockchain-future-section {
+    .blockchain-container {
+      gap: 2rem;
+    }
+
+    .blockchain-content {
+      h2 {
+        font-size: 2rem;
+      }
+    }
+  }
+}
+
+@media (max-width: 768px) {
+  .blockchain-future-section {
+    padding: 4rem 0;
+
+    .blockchain-container {
+      flex-direction: column;
+      gap: 2rem;
+    }
+
+    .blockchain-image-wrapper {
+      flex: 1 1 100%;
+    }
+
+    .blockchain-content {
+      flex: 1 1 100%;
+
+      h2 {
+        font-size: 1.5rem;
+      }
+    }
+  }
+}

@@ -1,0 +1,30 @@
+// Colors
+$color-primary: #a3ff12; // Neon Green
+$color-bg-dark: #050505;
+$color-bg-card: #0f0f0f;
+$color-text-white: #ffffff;
+$color-text-gray: #a1a1a1;
+$color-border: #1f1f1f;
+
+// Gradients
+$gradient-primary: linear-gradient(135deg, #a3ff12 0%, #70b30d 100%);
+$gradient-dark: linear-gradient(180deg, #050505 0%, #0a0a0a 100%);
+
+// Typography
+$font-family-main: 'Outfit', sans-serif;
+
+// Spacing
+$spacing-xs: 0.5rem;
+$spacing-sm: 1rem;
+$spacing-md: 2rem;
+$spacing-lg: 4rem;
+$spacing-xl: 8rem;
+
+// Border Radius
+$border-radius-sm: 8px;
+$border-radius-md: 16px;
+$border-radius-lg: 24px;
+$border-radius-full: 9999px;
+
+// Transitions
+$transition-default: all 0.3s ease;

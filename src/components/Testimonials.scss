@@ -1,0 +1,106 @@
+// Testimonials Component Styles
+.testimonials-section {
+  padding: 6rem 0;
+  background: #0a0a0a;
+
+  .testimonials-header {
+    text-align: center;
+    margin-bottom: 4rem;
+
+    .testimonials-subtitle {
+      color: #a3ff12;
+      font-size: 0.9rem;
+      font-weight: 600;
+      display: block;
+      margin-bottom: 1rem;
+    }
+
+    h2 {
+      font-size: 2.5rem;
+      font-weight: 700;
+      margin-bottom: 1rem;
+      color: #fff;
+    }
+
+    p {
+      color: #a1a1a1;
+      max-width: 600px;
+      margin: 0 auto;
+      line-height: 1.6;
+    }
+  }
+
+  .testimonials-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 2rem;
+
+    .testimonial-card {
+      background: #050505;
+      padding: 2rem;
+      border-radius: 16px;
+      border: 1px solid rgba(255, 255, 255, 0.05);
+      transition: transform 0.3s, border-color 0.3s;
+
+      &:hover {
+        transform: translateY(-5px);
+        border-color: rgba(163, 255, 18, 0.2);
+      }
+
+      .testimonial-text {
+        color: #ccc;
+        font-size: 1rem;
+        line-height: 1.6;
+        margin-bottom: 1.5rem;
+        font-style: italic;
+      }
+
+      .testimonial-author {
+        display: flex;
+        align-items: center;
+        gap: 1rem;
+
+        .author-avatar {
+          width: 40px;
+          height: 40px;
+          border-radius: 50%;
+          background: #333;
+          flex-shrink: 0;
+        }
+
+        .author-info {
+          h4 {
+            font-size: 1rem;
+            margin-bottom: 2px;
+            color: #fff;
+          }
+
+          span {
+            color: #a1a1a1;
+            font-size: 0.8rem;
+          }
+        }
+      }
+    }
+  }
+}
+
+// Responsive Design
+@media (max-width: 768px) {
+  .testimonials-section {
+    padding: 4rem 0;
+
+    .testimonials-header {
+      margin-bottom: 3rem;
+
+      h2 {
+        font-size: 1.8rem;
+      }
+    }
+
+    .testimonials-grid {
+      grid-template-columns: 1fr;
+      gap: 1.5rem;
+    }
+  }
+}

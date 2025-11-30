@@ -1,0 +1,76 @@
+.cta-section {
+  padding: 8rem 0;
+  background: #000;
+  text-align: center;
+
+  .cta-content {
+    .cta-subtitle {
+      color: #a3ff12;
+      font-size: 0.9rem;
+      font-weight: 600;
+      display: block;
+      margin-bottom: 1rem;
+    }
+
+    h2 {
+      font-size: clamp(2rem, 4vw, 3.5rem);
+      font-weight: 700;
+      margin-bottom: 1.5rem;
+      line-height: 1.2;
+      color: #fff;
+    }
+
+    .cta-description {
+      color: #a1a1a1;
+      max-width: 600px;
+      margin: 0 auto 3rem;
+      font-size: 1.1rem;
+      line-height: 1.6;
+    }
+
+    .cta-button {
+      background: #a3ff12;
+      color: #000;
+      padding: 1rem 3rem;
+      border-radius: 9999px;
+      font-weight: 700;
+      font-size: 1.1rem;
+      border: none;
+      cursor: pointer;
+      transition: transform 0.2s, background 0.3s;
+
+      &:hover {
+        transform: scale(1.05);
+        background: #b8ff47;
+      }
+
+      &:active {
+        transform: scale(0.98);
+      }
+    }
+  }
+}
+
+// Responsive Design
+@media (max-width: 768px) {
+  .cta-section {
+    padding: 4rem 0;
+
+    .cta-content {
+      h2 {
+        font-size: clamp(1.5rem, 3vw, 2.5rem);
+        margin-bottom: 1.2rem;
+      }
+
+      .cta-description {
+        font-size: 1rem;
+        margin-bottom: 2rem;
+      }
+
+      .cta-button {
+        padding: 0.8rem 2rem;
+        font-size: 1rem;
+      }
+    }
+  }
+}
