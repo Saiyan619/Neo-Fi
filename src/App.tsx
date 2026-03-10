@@ -7,6 +7,7 @@ import Testimonials from './components/Testimonials';
 import FAQ from './components/FAQ';
 import CTA from './components/CTA';
 import Footer from './components/Footer';
+import BotpressChat from './components/BotpressChat';
 
 function App() {
   return (
@@ -14,6 +15,7 @@ function App() {
       <Navbar />
       <main>
         <Hero />
+        <BotpressChat />
         <Features />
         <Stats />
         <BlockchainFuture />
